@@ -1,0 +1,21 @@
+id	node_type
+SALVADEHYPOX-PWY: adenosine nucleotides degradation II	pathway
+PWY-7312: dTDP-&beta;-D-fucofuranose biosynthesis	pathway
+PWY-6353: purine nucleotides degradation II (aerobic)	pathway
+PWY-6606: guanosine nucleotides degradation II	pathway
+PWY66-389: phytol degradation	pathway
+TCA: TCA cycle I (prokaryotic)	pathway
+PWY0-1479: tRNA processing	pathway
+PWY-7392: taxadiene biosynthesis (engineered)	pathway
+PWY-5384: sucrose degradation IV (sucrose phosphorylase)	pathway
+HROV-vOTU07618	virus
+HROV-vOTU20811	virus
+HROV-vOTU72475	virus
+HROV-vOTU03764	virus
+HROV-vOTU35149	virus
+HROV-vOTU75944	virus
+s__Haemophilus_D parainfluenzae_N	bacteria
+s__Bifidobacterium longum	bacteria
+s__HROM_Genome_0948	bacteria
+s__Haemophilus_D sp900756875	bacteria
+s__Lasiodiplodia sp. KE8409	fungi

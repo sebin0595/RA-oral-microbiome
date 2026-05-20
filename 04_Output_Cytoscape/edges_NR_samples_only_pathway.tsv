@@ -1,0 +1,20 @@
+source	target	rho	p_value	abs_rho	edge_type	group	q_value
+SALVADEHYPOX-PWY: adenosine nucleotides degradation II	s__Bifidobacterium longum	0.6181818181818182	0.042645569805326695	0.6181818181818182	pathway__bacteria	NonResponder_samples	0.042645569805326695
+PWY-7312: dTDP-&beta;-D-fucofuranose biosynthesis	s__Treponema sp905372265	-0.6881023532039754	0.019248279279114152	0.6881023532039754	pathway__bacteria	NonResponder_samples	0.03600129260072328
+PWY-7312: dTDP-&beta;-D-fucofuranose biosynthesis	s__Haemophilus_D sp900756875	0.7248011453748541	0.011623377090112992	0.7248011453748541	pathway__bacteria	NonResponder_samples	0.03474176618690148
+PWY-6353: purine nucleotides degradation II (aerobic)	s__Bifidobacterium longum	0.6545454545454547	0.028864598957001886	0.6545454545454547	pathway__bacteria	NonResponder_samples	0.03917338429878828
+PWY-6596: adenosine nucleotides degradation I	s__Bifidobacterium longum	0.790909090909091	0.003746082953397406	0.790909090909091	pathway__bacteria	NonResponder_samples	0.0335634187980778
+PWY66-389: phytol degradation	s__Treponema sp905372265	-0.6545454545454547	0.028864598957001886	0.6545454545454547	pathway__bacteria	NonResponder_samples	0.03917338429878828
+TCA: TCA cycle I (prokaryotic)	s__Streptococcus oralis_Y	0.7727272727272727	0.005299487178643863	0.7727272727272727	pathway__bacteria	NonResponder_samples	0.0335634187980778
+PWY0-1479: tRNA processing	s__Treponema sp905372265	-0.6272727272727273	0.03884525362035334	0.6272727272727273	pathway__bacteria	NonResponder_samples	0.042645569805326695
+PWY-7210: pyrimidine deoxyribonucleotides biosynthesis from CTP	s__Bifidobacterium longum	0.7727272727272727	0.005299487178643863	0.7727272727272727	pathway__bacteria	NonResponder_samples	0.0335634187980778
+PWY-7392: taxadiene biosynthesis (engineered)	s__Bifidobacterium longum	0.6818181818181819	0.020842853610945056	0.6818181818181819	pathway__bacteria	NonResponder_samples	0.03600129260072328
+SALVADEHYPOX-PWY: adenosine nucleotides degradation II	s__Aspergillus jensenii	0.7181818181818183	0.01279959806885844	0.7181818181818183	pathway__fungi	NonResponder_samples	0.03474176618690148
+PWY66-389: phytol degradation	s__Penicillium expansum	-0.6454545454545455	0.03196279932801745	0.6454545454545455	pathway__fungi	NonResponder_samples	0.040486212482155434
+PWY-7392: taxadiene biosynthesis (engineered)	s__Rosellinia necatrix	-0.7363636363636363	0.009759535959916903	0.7363636363636363	pathway__fungi	NonResponder_samples	0.03474176618690148
+HROV-vOTU66954	SALVADEHYPOX-PWY: adenosine nucleotides degradation II	0.7000000000000001	0.01647097883651441	0.7000000000000001	pathway__virus	NonResponder_samples	0.03600129260072328
+HROV-vOTU20811	PWY-6596: adenosine nucleotides degradation I	-0.6181818181818182	0.042645569805326695	0.6181818181818182	pathway__virus	NonResponder_samples	0.042645569805326695
+HROV-vOTU07618	PWY66-389: phytol degradation	-0.7545454545454545	0.00728204100842914	0.7545454545454545	pathway__virus	NonResponder_samples	0.034589694790038414
+HROV-vOTU66954	PWY66-389: phytol degradation	-0.6818181818181819	0.020842853610945056	0.6818181818181819	pathway__virus	NonResponder_samples	0.03600129260072328
+HROV-vOTU75944	TCA: TCA cycle I (prokaryotic)	-0.6272727272727273	0.03884525362035334	0.6272727272727273	pathway__virus	NonResponder_samples	0.042645569805326695
+HROV-vOTU75944	PWY0-1479: tRNA processing	-0.6636363636363638	0.025984133918765504	0.6636363636363638	pathway__virus	NonResponder_samples	0.03917338429878828
